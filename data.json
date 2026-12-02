@@ -12232,7 +12232,7 @@
     },	
 	"i01_AoH": {
       "Front": {
-        "Name": "Mind Shield",
+        "Name": "SinSlash",
         "Sun": 3,
         "Type": "Action",
         "Category": "Offensive",
@@ -12257,8 +12257,8 @@
             }
           ],
           "Successes": {
-            "3": "Deal ({successes}+2){damage},"
-			"1": "Deal {successes}{damage}."
+            "2": "Deal ({successes}+{half div})[Fire]{damage}",
+            "1": "Deal ({successes}+{half div})[Fire]{damage}. You loose 2 HP"
           }
         }
       },
