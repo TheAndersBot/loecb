@@ -12230,48 +12230,5 @@
         "Note": "Anytime: Pay 1{fate} to refresh this card"
       }
     },
-	"i05_AoH": {
-      "Front": {
-        "Name": "Divinum Arrow",
-        "Moon": 1,
-        "Type": "Action",
-        "Category": "Offensive",
-        "Keywords": [
-          "Attack",
-          "Spell"
-        ],
-        "Requires": [
-          "Taskmaster's Spike"
-        ],
-        "Target": "1 in any range",
-        "Roll": {
-          "ATT": [
-            "INT"
-          ],
-		  "DIV": true,
-          "Modifiers": [
-            {
-              "Dice": 1,
-              "Triggers": [
-                "Arcana",
-				"Engineering"
-              ]
-            },
-          ],
-		  "Difficulty": 10,
-          "Successes": {
-            "3": "Deal {half div} [Divinum] {damage}. Add 1 {damage} for each space bwtween you and the target (excluding your spaces). You gain 1{terror},",
-            "0": "You gain 1{terror}."
-          }
-        }
-      },
-      "Back": {
-        "Moon": 2,
-        "Text": [
-          "The Enemy with your Effect token moves by 2 spaces fewer."
-        ],
-        "Warning": "Start of your activation: Do not refresh this card unless you pay 1{fate}"
-      }
-    }
   }
 }
