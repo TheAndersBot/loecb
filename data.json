@@ -2401,7 +2401,7 @@
       ],
       "DisplayName": "Hardened Battleplate"
     },
-    "Higer Realm Robes": {
+    "Higher Realm Robes": {
       "Id": 119,
       "Type": "Chest",
       "Tier": "Rare",
@@ -2409,7 +2409,7 @@
         "Lore"
       ],
       "Card": "i23",
-      "DisplayName": "Higer Realm Robes"
+      "DisplayName": "Higher Realm Robes"
     },
     "Moonshroud": {
       "Id": 120,
@@ -2873,14 +2873,14 @@
       "Keywords": [
         "Stealth"
       ],
-      "Effect": "When you move treat your MOB as 5 higer",
+      "Effect": "When you move treat your MOB as 5 higher",
       "DisplayName": "Master Thief's Sneakers"
     },
     "Runner's Boots": {
       "Id": 163,
       "Type": "Feet",
       "Tier": "Uncommon",
-      "Passive": "Treat your MOB as 2 higer",
+      "Passive": "Treat your MOB as 2 higher",
       "DisplayName": "Runner's Boots"
     },
     "Swift Jackboots": {
@@ -5930,7 +5930,7 @@
       },
       "Back": {
         "Moon": 2,
-        "Warning": "Start of your Acitvation: Do not refresh this card, unless you pay 1 {fate}"
+        "Warning": "Start of your Activation: Do not refresh this card, unless you pay 1 {fate}"
       }
     },
     "P02": {
@@ -6181,7 +6181,7 @@
       "Back": {
         "Moon": 2,
         "Text": [
-          "When a Party Memeber in R4 begins their Activation, roll DIV:",
+          "When a Party Member in R4 begins their Activation, roll DIV:",
           "  8+: They gain 1 ATT Boon and heal 2 HP.",
           "  4+: They gain 1 ATT Boon or heal 1 HP"
         ],
@@ -8176,7 +8176,7 @@
       },
       "Back": {
         "Moon": 4,
-        "Note": "Start of your Acitvation: You may choose not to refresh this card",
+        "Note": "Start of your Activation: You may choose not to refresh this card",
         "Warning": "When you refresh this card, discard Rot Golem"
       }
     },
@@ -8545,7 +8545,7 @@
         "Text": [
           "Party Members support you with 1 die fewer. When you deal {damage} with [Melee], add STR {damage} and gain 1 {terror}"
         ],
-        "Note": "Start of your Acitvation: You may gain 1 {terror} to not refresh this card"
+        "Note": "Start of your Activation: You may gain 1 {terror} to not refresh this card"
       }
     },
     "PP08": {
@@ -9772,7 +9772,7 @@
       },
       "Back": {
         "Moon": 2,
-        "Warning": "Start of your Acitvation: Do not refresh this card unless you pay 1 {fate}"
+        "Warning": "Start of your Activation: Do not refresh this card unless you pay 1 {fate}"
       }
     },
     "S06": {
@@ -9806,7 +9806,7 @@
         }
       },
       "Back": {
-        "Warning": "Start of you Acitvation: Do not refresh this card, unless you pay 1 {fate}"
+        "Warning": "Start of you Activation: Do not refresh this card, unless you pay 1 {fate}"
       }
     },
     "S07": {
@@ -11528,7 +11528,7 @@
         "Type": "Reaction",
         "Category": "Support",
         "Requires": [
-          "Higer Realm Robes"
+          "Higher Realm Robes"
         ],
         "Condition": "During a Roll using [Spell]",
         "Target": "Self",
