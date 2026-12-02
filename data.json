@@ -1578,7 +1578,7 @@
       "Keywords": [
         "Lore"
       ],
-      "Effect": "During your Roll: Gain 1 choosen [Keyword]",
+      "Effect": "During your Roll: Gain 1 chosen [Keyword]",
       "Tier": "Basic",
       "Id": 29
     },
@@ -1801,7 +1801,7 @@
     "Penitent's Clogs": {
       "Type": "Feet",
       "DisplayName": "Penitent's Clogs",
-      "Effect": "Druing your Roll: Reduce {en} by 1",
+      "Effect": "During your Roll: Reduce {en} by 1",
       "Tier": "Basic",
       "Id": 54
     },
@@ -2124,7 +2124,7 @@
       "Effect": "Stabilize all PMs in any range.",
       "DisplayName": "Empowering Incense"
     },
-    "Energigin Brew": {
+    "Energizing Brew": {
       "Id": 91,
       "Type": "Small",
       "Tier": "Rare",
@@ -2132,7 +2132,7 @@
         "Alchemy"
       ],
       "Effect": "Gain 1 Action",
-      "DisplayName": "Energigin Brew"
+      "DisplayName": "Energizing Brew"
     },
     "Focus Band": {
       "Id": 92,
@@ -2176,7 +2176,7 @@
       "Type": "Small",
       "Tier": "Rare",
       "Keywords": [
-        "Aritstry"
+        "Artistry"
       ],
       "Effect": "You and PMs in R2 heal 3{terror}",
       "DisplayName": "Jeweled Ring"
