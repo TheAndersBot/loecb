@@ -2918,17 +2918,6 @@
       "Effect": "During your [Melee] [Attack] Add+3{damage} for each your [Stealth]",
       "DisplayName": "Reclaimed Slippers"
     },
-	"Noble’s Signet": {
-      "Id": 5202,
-      "Type": "Small",
-      "Tier": "Quest",
-      "Keywords": [
-        "Artifact",
-        "Brilliance"
-      ],
-	  "Card": "i02 ItW",
-      "DisplayName": "Noble’s Signet"
-	},
 	"Archivist’s Circlet": {
       "Id": 5204,
       "Type": "Head",
