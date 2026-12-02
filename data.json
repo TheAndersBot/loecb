@@ -12216,7 +12216,8 @@
           "ATT": [
             "INT"
           ],
-          "Successes": {
+           "Difficulty": 9,
+		   "Successes": {
             "1": "Prevent {successes}{terror}."
           }
 	    } 
