@@ -2064,7 +2064,7 @@
       "Effect": "Switch places with PM in R4",
       "DisplayName": "Grim Totem"
     },
-    "Locky Bone": {
+    "Lucky Bone": {
       "Id": 85,
       "Type": "Small",
       "Tier": "Uncommon",
@@ -2072,7 +2072,7 @@
         "Pathfinding"
       ],
       "Effect": "During your roll: If you have at least one 12 result, gain 1 brill",
-      "DisplayName": "Locky Bone"
+      "DisplayName": "Lucky Bone"
     },
     "Lucky Wrench": {
       "Id": 86,
@@ -2141,7 +2141,7 @@
       "Keywords": [
         "Sleight of Hand"
       ],
-      "Effect": "During any Roll: Your ATT Bons give 2 additional dice. Gain 1 {terror}",
+      "Effect": "During any Roll: Your ATT Boons give 2 additional dice. Gain 1 {terror}",
       "DisplayName": "Focus Band"
     },
     "Forgotten Seal": {
@@ -2304,7 +2304,7 @@
       "Keywords": [
         "Vestigial"
       ],
-      "Effect": "During your Roll: Your ATT Bons give you 1 additional die",
+      "Effect": "During your Roll: Your ATT Boons give you 1 additional die",
       "DisplayName": "Vestigial Crown"
     },
     "Iron Chainmail": {
