@@ -12229,42 +12229,6 @@
         "Moon": 1,
         "Note": "Anytime: Pay 1{fate} to refresh this card"
       }
-    },	
-	"i01_AoH": {
-      "Front": {
-        "Name": "Sin Slash",
-        "Sun": 3,
-        "Type": "Action",
-        "Category": "Offensive",
-        "Keywords": [
-          "Attack",
-          "Melee"
-        ],
-        "Requires": [
-          "Black Longsword"
-        ],
-        "Target": "1 in R2",
-        "Roll": {
-          "ATT": [
-            "STR"
-          ],
-          "Modifiers": [
-            {
-              "Dice": 1,
-              "Triggers": [
-                "Intimidation"
-              ]
-            },
-          ],
-          "Successes": {
-            "2": "Deal ({successes}+{half div})[Fire]{damage}",
-            "1": "Deal ({successes}+{half div})[Fire]{damage}. You loose 2 HP"
-          }
-        }
-      },
-      "Back": {
-        "Sun": 2,
-      }
     },
 	"i05_AoH": {
       "Front": {
