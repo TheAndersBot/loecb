@@ -1,2 +1,3 @@
-# https-theandersbot.github.io-loecb-
-LOE Character Builder
+# loecharactercraft
+
+https://barsandcat.github.io/loecharactercraft/
