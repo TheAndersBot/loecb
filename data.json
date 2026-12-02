@@ -2939,7 +2939,7 @@
 	  "Card": "i02 ItW",
       "DisplayName": "Noble’s Signet"
 	},
-	"Archivist’s Circlet": {
+	"Archivist's Circlet": {
       "Id": 5204,
       "Type": "Head",
       "Tier": "Quest",
@@ -2947,7 +2947,7 @@
 		"Brilliance"
       ],
 	  "Card": "i04 ItW",
-      "DisplayName": "Archivist’s Circlet"
+      "DisplayName": "Archivist's Circlet"
 	},
 	"Black Longsword": {
       "Id": 2401,
@@ -12203,28 +12203,22 @@
     "i04 ItW": {
       "Front": {
         "Name": "Mind Shield",
-        "Sun": 1,
+		"Sun": 1,
         "Moon": 1,
         "Type": "Reaction",
-        "Category": "Defensive",
+        "Category": "Support",
         "Requires": [
           "Archivist's Circlet"
         ],
-        "Condition": "Against [Attack]",
-        "Target": "Self",
-        "Roll": {
-          "ATT": [
-            "INT"
-          ],
-		  "Difficulty": 9,
-          "Successes": {
-            "1": "Prevent {successes}{terror}.",
-          }
-        }
+        "Condition": "During a DIV Roll",
+        "Target": "Self or PM in R2",
+        "Text": [
+          "You gain 1{terror}. Target rolls an additional D6 DIV die."
+        ]
       },
       "Back": {
-        "Moon": 1,
-        "Note": "Anytime: Pay 1{fate} to refresh this card"
+        "Sun": 2,
+        "Warning": "Start of your activation: Do not refresh this card unless you pay 1{fate}."
       }
     }	
   }
