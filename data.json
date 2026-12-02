@@ -2927,7 +2927,17 @@
         "Ranged"
       ],
       "DisplayName": "Club/Staff Sling"
-    }
+    },
+    "Test Ring": {
+      "Id": 169,
+      "Type": "Small",
+      "Tier": "Quest",
+      "Keywords": [
+        "Aritstry"
+      ],
+      "Effect": "Test effect.",
+      "DisplayName": "Test Ring"
+    },
   },
   "AdvancementTrees": [
     {
