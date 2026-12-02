@@ -2918,6 +2918,17 @@
       "Effect": "During your [Melee] [Attack] Add+3{damage} for each your [Stealth]",
       "DisplayName": "Reclaimed Slippers"
     },
+	"Noble’s Signet": {
+      "Id": 5202,
+      "Type": "Small",
+      "Tier": "Quest",
+      "Keywords": [
+        "Artifact",
+        "Brilliance"
+      ],
+	  "Card": "i02 ItW",
+      "DisplayName": "Noble’s Signet"
+	},
 	"Archivist’s Circlet": {
       "Id": 5204,
       "Type": "Head",
@@ -3003,7 +3014,6 @@
       "Id": 2408,
       "Type": "Small",
       "Tier": "Quest",
-      ],
       "Effect": "Pull anyone in R4 by 3",
       "DisplayName": "Pliant Sprout"
     },	 
@@ -3011,7 +3021,6 @@
       "Id": 2409,
       "Type": "Small",
       "Tier": "Quest",
-      ],
       "Effect": "Push anyone in R4 by 3",
       "DisplayName": "Stiff Sprout"
     },
