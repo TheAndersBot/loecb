@@ -3024,7 +3024,6 @@
       "Id": 2408,
       "Type": "Small",
       "Tier": "Quest",
-      ],
       "Effect": "Pull anyone in R4 by 3",
       "DisplayName": "Pliant Sprout"
     },	 
@@ -3032,7 +3031,6 @@
       "Id": 2409,
       "Type": "Small",
       "Tier": "Quest",
-      ],
       "Effect": "Push anyone in R4 by 3",
       "DisplayName": "Stiff Sprout"
     },
