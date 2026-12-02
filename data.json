@@ -12266,32 +12266,6 @@
         "Sun": 2,
       }
     },
-    "i02_AoH": {
-      "Front": {
-        "Name": "Brill-infused Block",
-        "Sun": 3,
-        "Type": "Reaction",
-        "Category": "Defensive",
-        "Requires": [
-          "Brill Shield"
-        ],
-        "Condition": "Against [Melee] or [Ranged]",
-        "Target": "Self",
-        "Roll": {
-          "ATT": [
-            "STR"
-          ],
-		   "DIV": true,
-          "Successes": {
-            "3": "Prevent {div} or {successes}{damage},",
-            "1": "Prevent {successes}{damage}"
-          }
-        }
-      },
-      "Back": {
-        "Sun": 1,
-        "Note": "Anytime: Pay 1 {fate} to refresh this card"
-      }
 	"i05_AoH": {
       "Front": {
         "Name": "Divinum Arrow",
