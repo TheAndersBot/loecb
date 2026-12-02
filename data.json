@@ -2928,16 +2928,27 @@
       ],
       "DisplayName": "Club/Staff Sling"
     },
-    "Test Ring": {
-      "Id": 169,
+	"Noble’s Signet": {
+      "Id": 5202,
       "Type": "Small",
       "Tier": "Quest",
       "Keywords": [
-        "Aritstry"
+        "Artifact",
+		"Brilliance"
       ],
-      "Effect": "Test effect.",
-      "DisplayName": "Test Ring"
-    }
+	  "Card": "i02 ItW",
+      "DisplayName": "Noble’s Signet"
+	},
+	"Archivist’s Circlet": {
+      "Id": 5204,
+      "Type": "Head",
+      "Tier": "Quest",
+      "Keywords": [
+		"Brilliance"
+      ],
+	  "Card": "i04 ItW",
+      "DisplayName": "Archivist’s Circlet"
+	}
   },
   "AdvancementTrees": [
     {
