@@ -12179,56 +12179,5 @@
         "Note": "Anytime: Gain 1{terror} to refresh this card"
       }
     },
-    "i02_ItW": {
-      "Front": {
-        "Name": "Enhance Divinum",
-		"Sun": 1,
-        "Moon": 1,
-        "Type": "Reaction",
-        "Category": "Support",
-        "Keywords": [
-          "Spell"
-        ],
-        "Requires": [
-          "Noble's Signet"
-        ],
-        "Condition": "During a DIV Roll",
-        "Target": "Self or PM in R2",
-        "Text": [
-          "You gain 1{terror}. Targer rolls an additional D6 DIV die."
-        ]
-      },
-      "Back": {
-        "Sun": 2,
-        "Warning": "Start of your activation: Do not refresh this card unless you pay 1{fate}."
-      }
-    },
-    "i04_ItW": {
-      "Front": {
-        "Name": "Mind Shield",
-        "Sun": 1,
-        "Moon": 1,
-        "Type": "Reaction",
-        "Category": "Defensive",
-        "Requires": [
-          "Archivist's Circlet"
-        ],
-        "Condition": "Against [Attack]",
-        "Target": "Self",
-        "Roll": {
-          "ATT": [
-            "INT"
-          ],
-		  "Difficulty": 9,
-          "Successes": {
-            "1": "Prevent {successes}{terror}."
-          }
-        }
-      },
-      "Back": {
-        "Moon": 1,
-        "Note": "Anytime: Pay 1{fate} to refresh this card"
-      }
-    },
   }
 }
