@@ -12229,38 +12229,31 @@
     },
     "i01 AoH": {
       "Front": {
-        "Name": "Sinister Slash",
-        "Sun": 3,
+        "Name": "Sin Slash",
+        "Sun": 1,
         "Type": "Action",
         "Category": "Offensive",
-		"Keywords": [
+        "Keywords": [
           "Attack"
-		],
-        "Requires": [
-          "Black Longsword"
         ],
-        "Target": "1 in R2",
+        "Requires": [
+          "Sword"
+        ],
+        "Target": "1 in R1",
         "Roll": {
           "ATT": [
-            "STR"
-          ],
-          "Modifiers": [
-            {
-              "Dice": 1,
-              "Triggers": [
-                "Intimidation",
-				"Leadership"
-              ]
-            }
+            "AGI"
           ],
           "Successes": {
-            "3": "Deal ({successes}+2){damage},"
-			"1": "Deal {successes}{damage}."
+            "1": "Deal {successes} {damage}"
           }
         }
       },
       "Back": {
         "Sun": 2,
+        "Text": [
+          "Roll 1 additional die during your Defensive Reactions against [Melee]"
+        ]
       }
     }	
   }
