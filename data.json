@@ -12241,27 +12241,20 @@
           "Melee"
         ],
         "Requires": [
-          "Tablet of Flame"
+          "Black Longsword"
         ],
-        "Target": "1 in R2+",
+        "Target": "1 in R2",
         "Roll": {
           "ATT": [
-            "INT"
+            "STR"
           ],
-          "DIV": true,
           "Modifiers": [
             {
               "Dice": 1,
               "Triggers": [
-                "Fire"
+                "Intimidation"
               ]
             },
-            {
-              "Dice": -1,
-              "Triggers": [
-                "Armor"
-              ]
-            }
           ],
           "Successes": {
             "2": "Deal ({successes}+{half div})[Fire]{damage}",
