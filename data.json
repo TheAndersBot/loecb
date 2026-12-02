@@ -2937,7 +2937,7 @@
       ],
       "Effect": "Test effect.",
       "DisplayName": "Test Ring"
-    },
+    }
   },
   "AdvancementTrees": [
     {
