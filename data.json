@@ -12216,8 +12216,8 @@
           "ATT": [
             "INT"
           ],
-           "Difficulty": 9,
-		   "Successes": {
+          "Difficulty": 9,
+		  "Successes": {
             "1": "Prevent {successes}{terror}."
           }
 	    } 
@@ -12225,6 +12225,42 @@
       "Back": {
         "Sun": 2,
         "Warning": "Start of your activation: Do not refresh this card unless you pay 1{fate}."
+      }
+    },
+    "i01 AoH": {
+      "Front": {
+        "Name": "Sinister Slash",
+        "Sun": 3,
+        "Type": "Action",
+        "Category": "Offensive",
+		"Keywords": [
+          "Attack"
+		],
+        "Requires": [
+          "Black Longsword"
+        ],
+        "Target": "1 in R2",
+        "Roll": {
+          "ATT": [
+            "STR"
+          ],
+          "Modifiers": [
+            {
+              "Dice": 1,
+              "Triggers": [
+                "Intimidation",
+				"Leadership"
+              ]
+            }
+          ],
+          "Successes": {
+            "3": "Deal ({successes}+2){damage},"
+			"1": "Deal {successes}{damage}."
+          }
+        }
+      },
+      "Back": {
+        "Sun": 2,
       }
     }	
   }
