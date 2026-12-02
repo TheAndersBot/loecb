@@ -2927,7 +2927,18 @@
         "Ranged"
       ],
       "DisplayName": "Club/Staff Sling"
-    }
+    },
+	"Noble’s Signet": {
+      "Id": 169,
+      "Type": "Small",
+      "Tier": "Quest",
+      "Keywords": [
+        "Artifact",
+		"Brilliance",
+      ],
+	  "Card": "i02_ItW",
+      "DisplayName": "Noble’s Signet"
+	},
   },
   "AdvancementTrees": [
     {
