@@ -12320,7 +12320,7 @@
           ],
 		  "Difficulty": 10,
           "Successes": {
-            "3": "Deal {half div} [Divinum] {damage}. Add 1 {damage} for each space bwtween you and the target (excluding your spaces). You gain 1{terror},",
+            "3": "Deal {half div} [Divinum] {damage}. Add 1 {damage} for each space between you and the target (excluding your spaces). You gain 1{terror},",
             "0": "You gain 1{terror}."
           }
         }
