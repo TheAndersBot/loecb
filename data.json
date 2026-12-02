@@ -2991,7 +2991,7 @@
       ],
       "Card": "i05 AoH",
       "Passive": "During your [Spell] [Attack]: Add 2{damage}",
-      "DisplayName": "Taskmaster's Spike"
+      "DisplayName": "Taskmaster's Spike",
 	},
 	"“Lifesaving” Talisman": {
       "Id": 2407,
