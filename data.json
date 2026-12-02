@@ -12232,27 +12232,34 @@
     },	
 	"i01_AoH": {
       "Front": {
-        "Name": "SinSlash",
+        "Name": "Sin Slash",
         "Sun": 3,
         "Type": "Action",
         "Category": "Offensive",
-		"Keywords": [
-          "Attack"
-		],
-        "Requires": [
-          "Black Longsword"
+        "Keywords": [
+          "Attack",
+          "Melee"
         ],
-        "Target": "1 in R2",
+        "Requires": [
+          "Tablet of Flame"
+        ],
+        "Target": "1 in R2+",
         "Roll": {
           "ATT": [
-            "STR"
+            "INT"
           ],
+          "DIV": true,
           "Modifiers": [
             {
               "Dice": 1,
               "Triggers": [
-                "Intimidation",
-				"Leadership"
+                "Fire"
+              ]
+            },
+            {
+              "Dice": -1,
+              "Triggers": [
+                "Armor"
               ]
             }
           ],
