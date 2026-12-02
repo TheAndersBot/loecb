@@ -12206,15 +12206,20 @@
 		"Sun": 1,
         "Moon": 1,
         "Type": "Reaction",
-        "Category": "Support",
+        "Category": "Defensive",
         "Requires": [
           "Archivist's Circlet"
         ],
-        "Condition": "During a DIV Roll",
-        "Target": "Self or PM in R2",
-        "Text": [
-          "You gain 1{terror}. Target rolls an additional D6 DIV die."
-        ]
+        "Condition": "Against [Attack]",
+        "Target": "Self",
+       "Roll": {
+          "ATT": [
+            "INT"
+          ],
+          "Successes": {
+            "1": "Prevent {successes}{terror}."
+          }
+	    } 
       },
       "Back": {
         "Sun": 2,
