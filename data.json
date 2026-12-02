@@ -12244,15 +12244,51 @@
           "ATT": [
             "STR"
           ],
-          "Successes": {
-            "3": "Deal ({successes}+2) {damage}",
-			"1": "Deal {successes} {damage}"
+          "Modifiers": [
+            {
+              "Dice": 1,
+              "Triggers": [
+                "Intimidation",
+				"Leadership"
+              ]
+            }
+          ],
+		  "Successes": {
+            "3": "Deal ({successes}+2) {damage},",
+			"1": "Deal {successes} {damage}."
           }
         }
       },
       "Back": {
         "Sun": 2
       }
-    }	
+    },
+    "i02 AoH": {
+      "Front": {
+        "Name": "Brill-infused Block",
+        "Sun": 3,
+        "Type": "Reaction",
+        "Category": "Defensive",
+        "Requires": [
+          "Brill Shield"
+        ],
+        "Condition": "Against [Melee] or [Ranged]",
+        "Target": "Self",
+        "Roll": {
+          "ATT": [
+            "STR"
+          ],
+		   "DIV": true,
+          "Successes": {
+            "3": "Prevent {div} or {successes}{damage},",
+            "1": "Prevent {successes}{damage}"
+          }
+        }
+      },
+      "Back": {
+        "Sun": 1,
+        "Note": "Anytime: Pay 1 {fate} to refresh this card"
+      }
+	}  
   }
 }
