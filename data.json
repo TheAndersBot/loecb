@@ -12207,11 +12207,11 @@
       "Front": {
         "Name": "Mind Shield",
         "Sun": 1,
-        "Moon": 1,
+		"Moon": 1,
         "Type": "Reaction",
         "Category": "Defensive",
         "Requires": [
-          "Archivist's Circlet"
+          "Archivist’s Circlet"
         ],
         "Condition": "Against [Attack]",
         "Target": "Self",
@@ -12219,14 +12219,14 @@
           "ATT": [
             "INT"
           ],
-		  "Difficulty": 9,
+          "Difficulty": 9,
           "Successes": {
-            "1": "Prevent {successes}{terror}.",
+            "2": "Prevent CHA {damage} (+2{damage}: Charm, Performer)."
           }
         }
       },
       "Back": {
-        "Moon": 1,
+        "Sun": 1,
         "Note": "Anytime: Pay 1{fate} to refresh this card"
       }
     },
@@ -12291,7 +12291,7 @@
       "Back": {
         "Sun": 1,
         "Note": "Anytime: Pay 1 {fate} to refresh this card"
-      }
+      },
 	"i05 AoH": {
       "Front": {
         "Name": "Divinum Arrow",
