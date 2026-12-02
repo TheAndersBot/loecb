@@ -6342,7 +6342,7 @@
       },
       "Back": {
         "Moon": 2,
-        "Warning": "Start of your Activation: Do not refresh thsi card, unless you gain 1 {terror}"
+        "Warning": "Start of your Activation: Do not refresh this card, unless you gain 1 {terror}"
       }
     },
     "P13": {
@@ -7929,7 +7929,7 @@
         "Sun": 2,
         "Moon": 2,
         "Text": [
-          "Gain a Ticking Vestigial Card (O01). Spwan Ticking Vestigial in R1."
+          "Gain a Ticking Vestigial Card (O01). Spawn Ticking Vestigial in R1."
         ],
         "Note": "Start of your Activation: You may choose not to refresh this card.",
         "Warning": "When you refresh this card, discard Ticking Vestigial"
@@ -11013,7 +11013,7 @@
             }
           ],
           "Successes": {
-            "1": "Deal {successes} [Light] {damage} ingoring {half div} {armor}"
+            "1": "Deal {successes} [Light] {damage} ignoring {half div} {armor}"
           }
         }
       },
@@ -11075,7 +11075,7 @@
         "Text": [
           "You and PMs roll 1 additional die during all [Melee] [Attacks] against the Enemy with your Effect token"
         ],
-        "Warning": "When you refersh this card, discard your Effect token from the Enemy"
+        "Warning": "When you refresh this card, discard your Effect token from the Enemy"
       }
     },
     "i09": {
@@ -11350,7 +11350,7 @@
     },
     "i18": {
       "Front": {
-        "Name": "Rythm of War",
+        "Name": "Rhythm of War",
         "Moon": 1,
         "Type": "Action",
         "Category": "Support",
@@ -11442,9 +11442,9 @@
         "Moon": 2,
         "Text": [
           "When the Enemy with your Effect token ends their Activation, deal them {damage} equal to the number of markers on this card.",
-          "Then heal a PM in anmy range by the same number."
+          "Then heal a PM in any range by the same number."
         ],
-        "Warning": "When youo refresh this card, discard all markers from this card and the Effect token from the Enemy"
+        "Warning": "When you refresh this card, discard all markers from this card and the Effect token from the Enemy"
       }
     },
     "i21": {
@@ -11477,7 +11477,7 @@
     },
     "i22": {
       "Front": {
-        "Name": "Shap Freeze",
+        "Name": "Snap Freeze",
         "Moon": 1,
         "Type": "Action",
         "Category": "Offensive",
@@ -11518,7 +11518,7 @@
         "Text": [
           "The Enemy with your Effect token moves by 2 spaces fewer."
         ],
-        "Warning": "When you refersh this card, discard your Effect token from the Enemy"
+        "Warning": "When you refresh this card, discard your Effect token from the Enemy"
       }
     },
     "i23": {
@@ -11701,7 +11701,7 @@
     },
     "i28": {
       "Front": {
-        "Name": "Divine Sacrafice",
+        "Name": "Divine Sacrifice",
         "Sun": 1,
         "Moon": 1,
         "Type": "Action",
@@ -11874,7 +11874,7 @@
         ],
         "Target": "Self",
         "Text": [
-          "Place your Effect toekn in a space in R6 without{danger}"
+          "Place your Effect token in a space in R6 without{danger}"
         ]
       },
       "Back": {
