@@ -2928,7 +2928,18 @@
       ],
       "DisplayName": "Club/Staff Sling"
     },
-	"Noble’s Signet": {
+	"Draining Dagger": {
+      "Id": 5201,
+      "Type": "Hand",
+      "Tier": "Quest",
+      "Keywords": [
+        "Melee"
+      ],
+      "Card": "i01 ItW",
+      "Passive": "During your [Attack]: Add 1{damage}",
+      "DisplayName": "Draining Dagger"
+    },
+	"Noble's Signet": {
       "Id": 5202,
       "Type": "Small",
       "Tier": "Quest",
@@ -2937,7 +2948,16 @@
 		"Brilliance"
       ],
 	  "Card": "i02 ItW",
-      "DisplayName": "Noble’s Signet"
+      "DisplayName": "Noble's Signet"
+	},
+	"White Bangle": {
+      "Id": 5203,
+      "Type": "Small",
+      "Tier": "Quest",
+      "Keywords": [
+        "Artifact"
+      ],
+      "DisplayName": "White Bangle"
 	},
 	"Archivist's Circlet": {
       "Id": 5204,
