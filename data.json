@@ -3062,6 +3062,106 @@
         "Intimidation"
       ],
       "DisplayName": "Damaged Blackhelm"
+	},
+	"Mining Kettle Hat": {
+      "Id": 2411,
+      "Type": "Head",
+      "Tier": "Quest",
+      "Keywords": [
+        "Light"
+      ],
+      "DisplayName": "Mining Kettle Hat"
+	},
+	"Burrow-Hunting Gaiters": {
+      "Id": 2412,
+      "Type": "Feet",
+      "Tier": "Quest",
+      "Keywords": [
+        "Vigilance"
+      ],
+	  "Effect": "Something something something.",
+      "DisplayName": "Burrow-Hunting Gaiters"
+	},
+	"Ancient Longaxe": {
+      "Id": 4601,
+      "Type": "Hand",
+      "Tier": "Quest",
+      "Keywords": [
+        "Vigilance"
+      ],
+	  "Effect": "Something something something.",
+      "DisplayName": "Ancient Longaxe"
+	},
+	"Red Scepter": {
+      "Id": 4602,
+      "Type": "Feet",
+      "Tier": "Quest",
+      "Keywords": [
+        "Vigilance"
+      ],
+	  "Effect": "Something something something.",
+      "DisplayName": "Red Scepter"
+	},
+	"Scepter of the Broken Sun": {
+      "Id": 4603,
+      "Type": "Feet",
+      "Tier": "Quest",
+      "Keywords": [
+        "Vigilance"
+      ],
+	  "Effect": "Something something something.",
+      "DisplayName": "Scepter of the Broken Sun"
+	},
+	"Servitor’s Heart": {
+      "Id": 4604,
+      "Type": "Feet",
+      "Tier": "Quest",
+      "Keywords": [
+        "Vigilance"
+      ],
+	  "Effect": "Something something something.",
+      "DisplayName": "Servitor’s Heart"
+	},
+	"Lurelight Core": {
+      "Id": 4605,
+      "Type": "Feet",
+      "Tier": "Quest",
+      "Keywords": [
+        "Vigilance"
+      ],
+	  "Effect": "Something something something.",
+      "DisplayName": "Lurelight Core"
+	},
+	"Cultist Robes": {
+      "Id": 4606,
+      "Type": "Feet",
+      "Tier": "Quest",
+      "Keywords": [
+        "Vigilance"
+      ],
+	  "Effect": "Something something something.",
+      "DisplayName": "Cultist Robes"
+	},
+	"Brill-woven Jackboots": {
+      "Id": 4607,
+      "Type": "Feet",
+      "Tier": "Quest",
+      "Keywords": [
+        "Vigilance"
+      ],
+	  "Effect": "Something something something.",
+      "DisplayName": "Brill-woven Jackboots"
+	},
+	"Shackles of Luminous Flow": {
+      "Id": 4608,
+      "Type": "Feet",
+      "Tier": "Quest",
+      "Keywords": [
+        "Brilliance",
+		"Light"
+      ],
+	  "Effect": "Your DIV is D12",
+      "DisplayName": "Shackles of Luminous Flow"
 	}
   },
   "AdvancementTrees": [
@@ -12197,6 +12297,42 @@
       "Back": {
         "Sun": 1,
         "Note": "Anytime: Gain 1{terror} to refresh this card"
+      }
+    },
+    "i01 ItW": {
+      "Front": {
+        "Name": "Draining Attack",
+        "Sun": 3,
+        "Type": "Action",
+        "Category": "Offensive",
+		"Keywords": [
+          "Attack"
+		],
+        "Requires": [
+          "Draining Dagger"
+        ],
+        "Target": "1 in R1",
+        "Roll": {
+          "ATT": [
+            "AGI"
+          ],
+          "Modifiers": [
+            {
+              "Dice": 1,
+              "Triggers": [
+                "Intimidation",
+				"Leadership"
+              ]
+            }
+          ],
+          "Successes": {
+            "3": "Deal ({successes}+2){damage},"
+			"1": "Deal {successes}{damage}."
+          }
+        }
+      },
+      "Back": {
+        "Sun": 2,
       }
     },
     "i02 ItW": {
