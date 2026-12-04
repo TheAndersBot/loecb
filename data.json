@@ -12306,13 +12306,13 @@
         "Sun": 3,
         "Type": "Action",
         "Category": "Offensive",
-		"Keywords": [
+        "Keywords": [
           "Attack"
-		],
+        ],
         "Requires": [
           "Draining Dagger"
         ],
-        "Target": "1 in R1",
+        "Target": "1 in R2",
         "Roll": {
           "ATT": [
             "AGI"
@@ -12326,14 +12326,14 @@
               ]
             }
           ],
-          "Successes": {
-            "3": "Deal ({successes}+2){damage},"
-			"1": "Deal {successes}{damage}."
+		  "Successes": {
+            "3": "Deal ({successes}+2) {damage},",
+			"1": "Deal {successes} {damage}."
           }
         }
       },
       "Back": {
-        "Sun": 2,
+        "Sun": 2
       }
     },
     "i02 ItW": {
