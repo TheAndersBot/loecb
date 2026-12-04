@@ -3156,6 +3156,7 @@
       "Id": 4608,
       "Type": "Feet",
       "Tier": "Quest",
+	  "DIV": "Upgrade",
       "Keywords": [
         "Brilliance",
 		"Light"
