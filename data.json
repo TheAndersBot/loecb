@@ -3087,14 +3087,15 @@
       "Type": "Hand",
       "Tier": "Quest",
       "Keywords": [
-        "Vigilance"
+        "Melee"
       ],
-	  "Effect": "Something something something.",
+      "Card": "i01 SoL",
+      "Passive": "During your [Attack]: Add 3{damage}",
       "DisplayName": "Ancient Longaxe"
 	},
 	"Red Scepter": {
       "Id": 4602,
-      "Type": "Feet",
+      "Type": "Hand",
       "Tier": "Quest",
       "Keywords": [
         "Vigilance"
@@ -3104,7 +3105,7 @@
 	},
 	"Scepter of the Broken Sun": {
       "Id": 4603,
-      "Type": "Feet",
+      "Type": "Hand",
       "Tier": "Quest",
       "Keywords": [
         "Vigilance"
@@ -3114,7 +3115,7 @@
 	},
 	"Servitor’s Heart": {
       "Id": 4604,
-      "Type": "Feet",
+      "Type": "Small",
       "Tier": "Quest",
       "Keywords": [
         "Vigilance"
@@ -3124,7 +3125,7 @@
 	},
 	"Lurelight Core": {
       "Id": 4605,
-      "Type": "Feet",
+      "Type": "Small",
       "Tier": "Quest",
       "Keywords": [
         "Vigilance"
@@ -3134,10 +3135,10 @@
 	},
 	"Cultist Robes": {
       "Id": 4606,
-      "Type": "Feet",
+      "Type": "Chest",
       "Tier": "Quest",
       "Keywords": [
-        "Vigilance"
+        "Lore"
       ],
 	  "Effect": "Something something something.",
       "DisplayName": "Cultist Robes"
@@ -3150,7 +3151,6 @@
       "Keywords": [
         "Armor"
       ],
-	  "Effect": "Something something something.",
       "DisplayName": "Brill-woven Jackboots"
 	},
 	"Shackles of Luminous Flow": {
