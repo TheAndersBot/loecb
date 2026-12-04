@@ -3146,8 +3146,9 @@
       "Id": 4607,
       "Type": "Feet",
       "Tier": "Quest",
+  	  "Passive": "2{armor} vs Spell or Thunder",
       "Keywords": [
-        "Vigilance"
+        "Armor"
       ],
 	  "Effect": "Something something something.",
       "DisplayName": "Brill-woven Jackboots"
@@ -3156,6 +3157,7 @@
       "Id": 4608,
       "Type": "Feet",
       "Tier": "Quest",
+	  "DIV": "D12",
       "Keywords": [
         "Brilliance",
 		"Light"
