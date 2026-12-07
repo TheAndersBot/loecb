@@ -12384,8 +12384,7 @@
     },
     "i01 ItW": {
       "Front": {
-        "Name": "Draining Attack",
-        "Sun": 3,
+        "Name": "Vicious Stab",
         "Type": "Action",
         "Category": "Offensive",
         "Keywords": [
@@ -12394,31 +12393,56 @@
         "Requires": [
           "Draining Dagger"
         ],
-        "Target": "1 in R2",
+        "Target": "1 in R1",
         "Roll": {
           "ATT": [
             "AGI"
           ],
-          "Modifiers": [
-            {
-              "Dice": 1,
-              "Triggers": [
-                "Intimidation",
-				"Leadership"
-              ]
-            }
-          ],
 		  "Successes": {
-            "3": "Deal ({successes}+2) {damage},",
-			"1": "Deal {successes} {damage}."
+			"1": "Deal {successes} {damage} (+4 {damage}: against Divinum). You heal 2 HP."
           }
         }
       },
       "Back": {
-        "Sun": 2
+        "Sun": 3
       }
     },
     "i02 ItW": {
+      "Front": {
+        "Name": "Empower",
+        "Type": "Action",
+        "Category": "Support",
+		"Keywords": [
+          "Spell"
+        ],
+        "Requires": [
+          "White Bangle"
+        ],
+        "Target": "Self or PM in R5",
+        "Roll": {
+          "ATT": [
+            "CHA"
+          ],
+		  "Modifiers": [
+            {
+              "Dice": 1,
+              "Triggers": [
+                "Lore"
+              ]
+            }
+          ],
+		  "Successes": {
+			"3": "Gain 2 different ATT Boons,",
+			"1": "Gain 1 ATT Boon."
+          }
+        }
+      },
+      "Back": {
+		"Moon": 2,
+        "Warning": "Start of your activation: Do not refresh this card unless you pay 1{fate}."
+      }
+	},
+    "i03 ItW": {
       "Front": {
         "Name": "Enhance Divinum",
 		"Sun": 1,
