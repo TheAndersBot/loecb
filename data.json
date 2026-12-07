@@ -1,4 +1,4 @@
-{
+e{
   "Races": [
     {
       "Id": 1,
@@ -10173,7 +10173,7 @@
         "Text": [
           "When you or PMs in R2 gain {terror}, gain 1 less"
         ],
-        "Note": "Start of your Activation: You man choose not to refresh this card"
+        "Note": "Start of your Activation: You may choose not to refresh this card"
       }
     },
     "S11": {
