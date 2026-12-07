@@ -12678,7 +12678,7 @@
             "STR"
           ],
           "Successes": {
-            "1": "Deal {Successes} {damage}. Discard 1 Boon to add AGI {damage}."
+            "1": "Deal {successes} {damage}. Discard 1 Boon to add AGI {damage}."
           }
         }
       },
