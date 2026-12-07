@@ -12657,7 +12657,7 @@
         ],
         "Requires": [
           "Recovered Battlesuit",
-		  "and at least 1 charge"
+		  "at least 1 charge"
         ],
         "Target": "All in 1 line",
         "Roll": {
