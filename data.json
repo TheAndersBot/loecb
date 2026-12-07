@@ -2044,7 +2044,7 @@
       "Id": 82,
       "Type": "Small",
       "Tier": "Uncommon",
-      "Effect": "Gain 2{fate}. Loose 2 HP.",
+      "Effect": "Gain 2{fate}. Lose 2 HP.",
       "DisplayName": "Flogger"
     },
     "Force Ward": {
@@ -8856,8 +8856,8 @@
             }
           ],
           "Successes": {
-            "1": "Deal ({successes}+{half div}) [Divinum] {damage}. You loose {half div} HP.",
-            "5": "Deal ({successes}+{div}) [Divinum] {damage}. You loose {half div} HP."
+            "1": "Deal ({successes}+{half div}) [Divinum] {damage}. You lose {half div} HP.",
+            "5": "Deal ({successes}+{div}) [Divinum] {damage}. You lose {half div} HP."
           }
         }
       },
@@ -10045,7 +10045,7 @@
           ],
           "Successes": {
             "3": "Resolve effects on the back",
-            "1": "You loose 2 HP, resolve effects on the back",
+            "1": "You lose 2 HP, resolve effects on the back",
             "0": "You gain 1 {terror}, do not flip this card"
           }
         }
@@ -11457,7 +11457,7 @@
 		  "Difficulty": 9,
           "Successes": {
             "2": "Deal ({successes}+{half div})[Fire]{damage}",
-            "1": "Deal ({successes}+{half div})[Fire]{damage}. You loose 2 HP"
+            "1": "Deal ({successes}+{half div})[Fire]{damage}. You lose 2 HP"
           }
         }
       },
@@ -12294,7 +12294,7 @@
           ],
           "Successes": {
             "3": "Deal ({successes}+STR){damage}ignoring AGI{armor}",
-            "1": "You loose 2 HP. Resolve 3"
+            "1": "You lose 2 HP. Resolve 3"
           }
         }
       },
@@ -12409,6 +12409,26 @@
     },
     "i02 ItW": {
       "Front": {
+        "Name": "Enhance Divinum",
+		"Sun": 1,
+        "Moon": 1,
+        "Type": "Reaction",
+        "Category": "Support",
+        "Requires": [
+          "Noble's Signet"
+        ],
+        "Condition": "During a DIV Roll",
+        "Target": "Self or PM in R2",
+        "Text": [
+          "You gain 1{terror}. Target rolls an additional D6 DIV die."
+        ]
+      },
+      "Back": {
+        "Warning": "Start of your activation: Do not refresh this card unless you pay 2{fate}."
+      }
+	},
+    "i03 ItW": {
+      "Front": {
         "Name": "Empower",
         "Type": "Action",
         "Category": "Support",
@@ -12440,26 +12460,6 @@
       "Back": {
 		"Moon": 2,
         "Warning": "Start of your activation: Do not refresh this card unless you pay 1{fate}."
-      }
-	},
-    "i03 ItW": {
-      "Front": {
-        "Name": "Enhance Divinum",
-		"Sun": 1,
-        "Moon": 1,
-        "Type": "Reaction",
-        "Category": "Support",
-        "Requires": [
-          "Noble's Signet"
-        ],
-        "Condition": "During a DIV Roll",
-        "Target": "Self or PM in R2",
-        "Text": [
-          "You gain 1{terror}. Target rolls an additional D6 DIV die."
-        ]
-      },
-      "Back": {
-        "Warning": "Start of your activation: Do not refresh this card unless you pay 2{fate}."
       }
 	},
     "i04 ItW": {
