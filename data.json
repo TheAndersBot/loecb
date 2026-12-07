@@ -3147,7 +3147,7 @@
 	},
 	"Recovered Battlesuit": {
       "Id": 2412,
-      "Type": "Feet",
+      "Type": "Chest",
       "Tier": "Quest",
       "Passive": "+2{armor} for each marker on this Item",
 	  "Keywords": [
