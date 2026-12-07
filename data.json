@@ -3047,7 +3047,8 @@
       "Tier": "Quest",
 	  "Passive": "1{armor}",
       "Keywords": [
-        "Armor"
+        "Armor",
+		"Brilliance"
       ],
       "Card": "i02 AoH",
       "DisplayName": "Brill Shield"
@@ -3197,7 +3198,7 @@
       "Type": "Hand",
       "Tier": "Quest",
       "Keywords": [
-        "Vigilance"
+        "Darkness"
       ],
       "Passive": "During your Spell [Attack]: Add 3{damage}",
       "DisplayName": "Scepter of the Broken Sun"
