@@ -2933,10 +2933,11 @@
       "Type": "Hand",
       "Tier": "Quest",
       "Keywords": [
-        "Melee"
+        "Brilliance",
+		"Melee"
       ],
       "Card": "i01 ItW",
-      "Passive": "During your [Attack]: Add 1{damage}",
+      "Passive": "During your [Attack]: Add 2{damage}",
       "DisplayName": "Draining Dagger"
     },
 	"Noble's Signet": {
@@ -2968,6 +2969,65 @@
       ],
 	  "Card": "i04 ItW",
       "DisplayName": "Archivist's Circlet"
+	},
+	"Ceremonial Fur Cap": {
+      "Id": 5205,
+      "Type": "Head",
+      "Tier": "Quest",
+      "Keywords": [
+        "Noble",
+		"Outlandish"
+      ],
+      "DisplayName": "Ceremonial Fur Cap"
+	},
+	"Fashionable Circlet": {
+      "Id": 5206,
+      "Type": "Head",
+      "Tier": "Quest",
+      "Keywords": [
+        "Cityborn",
+		"Noble"
+      ],
+      "DisplayName": "Fashionable Circlet"
+	},
+	"Exqusite Regalia": {
+      "Id": 5207,
+      "Type": "Chest",
+      "Tier": "Quest",
+      "Keywords": [
+        "Leadership",
+		"Noble"
+      ],
+      "DisplayName": "Exqusite Regalia"
+	},
+	"Formal Robe": {
+      "Id": 5208,
+      "Type": "Chest",
+      "Tier": "Quest",
+      "Keywords": [
+        "Noble",
+		"Scholarship"
+      ],
+      "DisplayName": "Formal Robe"
+	},
+	"Elegant Shoes": {
+      "Id": 5209,
+      "Type": "Feet",
+      "Tier": "Quest",
+      "Keywords": [
+        "Leadership",
+		"Noble"
+      ],
+      "DisplayName": "Elegant Shoes"
+	},
+	"Map Vestigial": {
+      "Id": 5210,
+      "Type": "Small",
+      "Tier": "Quest",
+      "Keywords": [
+		"Vestigial"
+      ],
+      "DisplayName": "Map Vestigial"
 	},
 	"Black Longsword": {
       "Id": 2401,
@@ -3007,7 +3067,6 @@
       "Tier": "Quest",
       "Keywords": [
         "Melee",
-		"Poison"
       ],
       "Card": "i04 AoH",
       "Passive": "During your [Attack]: Add 1{damage}",
@@ -3020,7 +3079,7 @@
       "Keywords": [
         "Artifact"
       ],
-      "Effect": "Swap places with a Creature within R4.",
+      "Card": "i03 AoH",
       "DisplayName": "Sky Orb"
     },	
     "Taskmaster's Spike": {
@@ -3044,14 +3103,20 @@
       "Id": 2408,
       "Type": "Small",
       "Tier": "Quest",
-      "Effect": "Pull anyone in R4 by 3",
+	  "Keywords": [
+        "Reach"
+      ],
+      "Effect": "Pull anyone in R3 by 32",
       "DisplayName": "Pliant Sprout"
     },	 
 	"Stiff Sprout": {
       "Id": 2409,
       "Type": "Small",
       "Tier": "Quest",
-      "Effect": "Push anyone in R4 by 3",
+	  "Keywords": [
+        "Reach"
+      ],
+      "Effect": "Push anyone in R3 by 2",
       "DisplayName": "Stiff Sprout"
     },
     "Damaged Blackhelm": {
@@ -3059,7 +3124,8 @@
       "Type": "Head",
       "Tier": "Quest",
       "Keywords": [
-        "Intimidation"
+        "Intimidation",
+		"Leadership"
       ],
       "DisplayName": "Damaged Blackhelm"
 	},
@@ -3076,61 +3142,74 @@
       "Id": 2412,
       "Type": "Feet",
       "Tier": "Quest",
-      "Keywords": [
-        "Vigilance"
-      ],
-	  "Effect": "Something something something.",
+	  "Effect": "Before any Activation: Move by your MOB. Then, if there's no Party Member in R2, gain 1 {terror}.",
       "DisplayName": "Burrow-Hunting Gaiters"
+	},
+	"Recovered Battlesuit": {
+      "Id": 2412,
+      "Type": "Feet",
+      "Tier": "Quest",
+      "Passive": "+2{armor} for each marker on this Item",
+	  "Keywords": [
+        "Armor",
+		"Brilliance"
+      ],
+      "Card": "i06 AoH",
+	  "DisplayName": "Recovered Battlesuit"
 	},
 	"Ancient Longaxe": {
       "Id": 4601,
       "Type": "Hand",
       "Tier": "Quest",
       "Keywords": [
-        "Melee"
+        "Melee",
+		"Reach"
       ],
       "Card": "i01 SoL",
       "Passive": "During your [Attack]: Add 3{damage}",
       "DisplayName": "Ancient Longaxe"
 	},
-	"Red Scepter": {
+	"Servitor's Heart": {
       "Id": 4602,
       "Type": "Hand",
       "Tier": "Quest",
       "Keywords": [
-        "Vigilance"
+        "Artifact",
+		"Spell"
       ],
-	  "Effect": "Something something something.",
+	  "Card": "i02 SoL",
+      "DisplayName": "Servitor's Heart"
+	},
+	"Red Scepter": {
+      "Id": 4603,
+      "Type": "Hand",
+      "Tier": "Quest",
+      "Keywords": [
+        "Melee",
+		"Fire"
+      ],
+	  "Card": "i03 SoL",
       "DisplayName": "Red Scepter"
 	},
 	"Scepter of the Broken Sun": {
-      "Id": 4603,
+      "Id": 4604,
       "Type": "Hand",
       "Tier": "Quest",
       "Keywords": [
         "Vigilance"
       ],
-	  "Effect": "Something something something.",
+      "Passive": "During your Spell [Attack]: Add 3{damage}",
       "DisplayName": "Scepter of the Broken Sun"
-	},
-	"Servitor’s Heart": {
-      "Id": 4604,
-      "Type": "Small",
-      "Tier": "Quest",
-      "Keywords": [
-        "Vigilance"
-      ],
-	  "Effect": "Something something something.",
-      "DisplayName": "Servitor’s Heart"
 	},
 	"Lurelight Core": {
       "Id": 4605,
       "Type": "Small",
       "Tier": "Quest",
       "Keywords": [
-        "Vigilance"
+        "Heart",
+		"Light"
       ],
-	  "Effect": "Something something something.",
+      "Effect": "During Your EN activation: You cannot be targeted",
       "DisplayName": "Lurelight Core"
 	},
 	"Cultist Robes": {
@@ -3138,9 +3217,10 @@
       "Type": "Chest",
       "Tier": "Quest",
       "Keywords": [
-        "Lore"
+        "Clergy",
+		"Fiendish"
       ],
-	  "Effect": "Something something something.",
+	  "Effect": "During your Spell Roll: Reroll all dice up to 2 times.",
       "DisplayName": "Cultist Robes"
 	},
 	"Brill-woven Jackboots": {
@@ -3149,7 +3229,8 @@
       "Tier": "Quest",
   	  "Passive": "2{armor} vs Spell or Thunder",
       "Keywords": [
-        "Armor"
+        "Armor",
+		"Brilliance"
       ],
       "DisplayName": "Brill-woven Jackboots"
 	},
@@ -3157,7 +3238,6 @@
       "Id": 4608,
       "Type": "Feet",
       "Tier": "Quest",
-	  "DIV": "D12",
       "Keywords": [
         "Brilliance",
 		"Light"
@@ -11374,6 +11454,7 @@
               ]
             }
           ],
+		  "Difficulty": 9,
           "Successes": {
             "2": "Deal ({successes}+{half div})[Fire]{damage}",
             "1": "Deal ({successes}+{half div})[Fire]{damage}. You loose 2 HP"
@@ -12354,8 +12435,7 @@
         ]
       },
       "Back": {
-        "Sun": 2,
-        "Warning": "Start of your activation: Do not refresh this card unless you pay 1{fate}."
+        "Warning": "Start of your activation: Do not refresh this card unless you pay 2{fate}."
       }
 	},
     "i04 ItW": {
@@ -12381,14 +12461,13 @@
 	    } 
       },
       "Back": {
-        "Sun": 2,
-        "Warning": "Start of your activation: Do not refresh this card unless you pay 1{fate}."
+        "Note": "Anytime: Pay 1 {fate} to refresh this card"
       }
     },
     "i01 AoH": {
       "Front": {
         "Name": "Sinister Slash",
-        "Sun": 3,
+        "Sun": 1,
         "Type": "Action",
         "Category": "Offensive",
         "Keywords": [
@@ -12400,7 +12479,8 @@
         "Target": "1 in R2",
         "Roll": {
           "ATT": [
-            "STR"
+            "STR",
+			"AGI"
           ],
           "Modifiers": [
             {
@@ -12418,19 +12498,19 @@
         }
       },
       "Back": {
-        "Sun": 2
+        "Sun": 3
       }
     },
     "i02 AoH": {
       "Front": {
-        "Name": "Brill-infused Block",
+        "Name": "Bolstered Block",
         "Sun": 3,
         "Type": "Reaction",
         "Category": "Defensive",
         "Requires": [
           "Brill Shield"
         ],
-        "Condition": "Against [Melee] or [Ranged]",
+        "Condition": "Against Attack",
         "Target": "Self",
         "Roll": {
           "ATT": [
@@ -12438,16 +12518,69 @@
           ],
 		   "DIV": true,
           "Successes": {
-            "3": "Prevent {div} or {successes}{damage},",
-            "1": "Prevent {successes}{damage}"
+            "3": "Prevent {div} {damage} or {successes}{damage},",
+            "1": "Prevent {half div}{damage}."
           }
         }
       },
       "Back": {
         "Sun": 1,
-        "Note": "Anytime: Pay 1 {fate} to refresh this card"
+        "Warning": "Start of your activation: Do not refresh this card unless you pay 1{fate}."
       }
 	},
+    "i03 AoH": {
+      "Front": {
+        "Name": "Translocation",
+        "Moon": 1,
+        "Type": "Action",
+        "Category": "Support",
+        "Requires": [
+          "Sky Orb"
+        ],
+        "Target": "PM in any range",
+        "Text": [
+          "Swap your model with another Party Member's Model."
+        ]
+      },
+      "Back": {
+        "Warning": "Start of your activation: Do not refresh this card unless you pay 1{fate}."
+      }
+    },
+    "i04 AoH": {
+      "Front": {
+        "Name": "Poisonous Stab",
+        "Moon": 1,
+        "Type": "Action",
+        "Category": "Offensive",
+        "Keywords": [
+          "Attack"
+        ],
+        "Requires": [
+          "Faderay's Sting"
+        ],
+        "Target": "1 in R1",
+        "Roll": {
+          "ATT": [
+            "AGI"
+          ],
+          "Modifiers": [
+            {
+              "Dice": 1,
+              "Triggers": [
+                "Stealth"
+              ]
+            }
+          ],
+		  "Successes": {
+			"1": "Deal {successes} {damage} (+1 {damage}: Poison). If the target is Elite or Boss, place your Effect token on the Enemy."
+          }
+        }
+      },
+      "Back": {
+        "Moon": 3,
+        "Note": "When you refresh this card, you may deal 4 {damage} to the Enemy with your Effect token and discard that Effect token."
+      }
+    },
 	"i05 AoH": {
       "Front": {
         "Name": "Divinum Arrow",
@@ -12484,12 +12617,74 @@
         }
       },
       "Back": {
-        "Moon": 2,
-        "Text": [
-          "The Enemy with your Effect token moves by 2 spaces fewer."
-        ],
-        "Warning": "Start of your activation: Do not refresh this card unless you pay 2{fate}"
+        "Moon": 3,
+        "Warning": "Start of your activation: Do not refresh this card unless you pay 1{fate}."
       }
-	}  
+	},
+	"i06 AoH": {
+      "Front": {
+        "Name": "Battlesuit Beam",
+        "Sun": 5,
+		"Moon": 3,
+        "Type": "Action",
+        "Category": "Offensive",
+        "Keywords": [
+          "Attack"
+        ],
+        "Requires": [
+          "Recovered Battlesuit",
+		  "and at least 1 charge"
+        ],
+        "Target": "All in 1 line",
+        "Roll": {
+          "ATT": [],
+          "Mode": "Highest",
+          "Difficulty": 10,
+          "Modifiers": [
+            {
+              "Dice": 1,
+              "Triggers": [
+                "Engineering"
+              ]
+            }
+          ],
+          "Successes": {
+            "3": "Deal 10 {damage}. Discard 1 charge,",
+            "1": "Deal 5 {damage}. Discard 1 charge."
+          }
+        }
+      },
+      "Back": {
+        "Sun": 3,
+		"Moon": 3,
+        "Warning": "Start of your activation: Do not refresh this card unless you discard 1 charge or pay 3{fate}."
+      }
+	},
+	"i01 SoL": {
+      "Front": {
+        "Name": "Heavy Smite",
+        "Sun": 3,
+        "Type": "Action",
+        "Category": "Offensive",
+        "Keywords": [
+          "Attack"
+        ],
+        "Requires": [
+          "Ancient Longaxe"
+        ],
+        "Target": "1 in R2",
+        "Roll": {
+          "ATT": [
+            "STR"
+          ],
+          "Successes": {
+            "1": "Deal {Successes} {damage}. Discard 1 Boon to add AGI {damage}."
+          }
+        }
+      },
+      "Back": {
+        "Sun": 2,
+      }
+	}	
   }
 }
