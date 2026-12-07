@@ -12399,7 +12399,7 @@
             "AGI"
           ],
 		  "Successes": {
-			"1": "Deal {successes} {damage} (+4 {damage}: against Divinum). You heal 2 HP."
+			"1": "Deal {successes} {damage} (+4 {damage}: against [Divinum]). You heal 2 HP."
           }
         }
       },
@@ -12596,7 +12596,7 @@
             }
           ],
 		  "Successes": {
-			"1": "Deal {successes} {damage} (+1 {damage}: Poison). If the target is Elite or Boss, place your Effect token on the Enemy."
+			"1": "Deal {successes} {damage} (+1 {damage}: [Poison]). If the target is [Elite] or [Boss], place your Effect token on the Enemy."
           }
         }
       },
