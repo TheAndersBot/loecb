@@ -3066,7 +3066,7 @@
       "Type": "Hand",
       "Tier": "Quest",
       "Keywords": [
-        "Melee",
+        "Melee"
       ],
       "Card": "i04 AoH",
       "Passive": "During your [Attack]: Add 1{damage}",
