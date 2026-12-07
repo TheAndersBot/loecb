@@ -12453,6 +12453,7 @@
               ]
             }
           ],
+		  "Difficulty": 8,
 		  "Successes": {
 			"3": "Gain 2 different ATT Boons,",
 			"1": "Gain 1 ATT Boon."
