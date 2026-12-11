@@ -2027,7 +2027,7 @@
       "Id": 80,
       "Type": "Small",
       "Tier": "Uncommon",
-      "Effect": "Against [Melee] prevet 10{damage}",
+      "Effect": "Against [Melee] prevent 10{damage}",
       "DisplayName": "Enchanted Pauldrons"
     },
     "Fine Herbs": {
@@ -5731,7 +5731,7 @@
             "STR"
           ],
           "Successes": {
-            "1": "Prevent ({successes}+1) {damage} or 1 {terror}."
+            "1": "Prevent ({successes}+1) {damage} and 1 {terror}."
           }
         }
       },
