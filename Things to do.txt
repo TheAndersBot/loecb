@@ -2,4 +2,4 @@ TO DO:
 	i02 SoL (Servitor's Heart Action Card, Front and Back)
 	i03 SoL (Red Scepter Action Card, Front and Back)
 Dagger Action Card Stab Text: "Roll AGI, +1 Die:" missing tag for +dice roll
-Subterfuge tag on Backstab doesn't calculate correctly
+Double check the text on backstab
