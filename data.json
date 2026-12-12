@@ -1255,7 +1255,8 @@
     {
       "Name": "Scoundrel",
       "Keywords": [
-        "Deception"
+        "Deception",
+		"Subterfuge"
       ],
       "AdvancementTrees": [
         "Thiefcraft",
