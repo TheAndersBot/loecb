@@ -1255,8 +1255,7 @@
     {
       "Name": "Scoundrel",
       "Keywords": [
-        "Deception",
-		"Subterfuge"
+        "Deception"
       ],
       "AdvancementTrees": [
         "Thiefcraft",
@@ -11299,12 +11298,6 @@
         "Roll": {
           "ATT": [
             "AGI"
-          ],
-          "Modifiers": [
-            {
-              "Dice": 1,
-              "Triggers": []
-            }
           ],
           "Successes": {
             "1": "Deal {successes}{damage} (+1{damage}: [Stealth])"
