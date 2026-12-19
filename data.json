@@ -11028,7 +11028,7 @@
             }
           ],
           "Successes": {
-            "3": "Deal ({successes}+3) {damage}. Reduce this {damage} by 1 for each space connected to the target's space.",
+            "3": "Deal ({successes}+5) {damage}. Reduce this {damage} by 1 for each space connected to the target's space.",
             "1": "Deal ({successes}+2) {damage}. Reduce this {damage} by 1 for each space connected to the target's space."
           }
         },
