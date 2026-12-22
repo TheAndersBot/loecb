@@ -3244,8 +3244,59 @@
         "Brilliance",
 		"Light"
       ],
-	  "Effect": "Your DIV is D12",
+	  "Passive": "Your DIV is D12",
       "DisplayName": "Shackles of Luminous Flow"
+	},
+	"Rusty Blade": {
+      "Id": 9901,
+      "Type": "Hand",
+      "Tier": "Common",
+      "Keywords": [
+        "Melee"
+      ],
+      "Card": "Pr01",
+      "Passive": "During your [Attack]: Add 1{damage}.",
+      "DisplayName": "Rusty Blade"
+	},
+	"Tower Shield": {
+      "Id": 9902,
+      "Type": "Hand",
+      "Tier": "Rare",
+      "Keywords": [
+        "Armor"
+      ],
+	  "Card": "Pr02",
+      "DisplayName": "Tower Shield"
+	},
+	"Taunting Idol": {
+      "Id": 9903,
+      "Type": "Small",
+      "Tier": "Common",
+      "Keywords": [
+        "Deception"
+      ],
+	  "Effect": "Pull 1 Enemy in R3 by 2.",
+      "DisplayName": "Taunting Idol"
+	},
+	"Box of Avarice": {
+      "Id": 9904,
+      "Type": "Small",
+      "Tier": "Uncommon",
+      "Keywords": [
+        "Artifact"
+      ],
+	  "Effect": "Pay 2 Brill to gain 2 {fate}.",
+      "DisplayName": "Box of Avarice"
+	},
+	"Faded Focus": {
+      "Id": 9905,
+      "Type": "Small",
+      "Tier": "Rare",
+      "Keywords": [
+        "Vestigial"
+      ],
+	  "Effect": "During your DIV Roll: Roll a D20 die instead of your DIV die. Gain +2{terror}.",
+      "DisplayName": "Faded Focus"
 	}
   },
   "AdvancementTrees": [
@@ -12705,6 +12756,88 @@
       },
       "Back": {
         "Sun": 2
+      }
+	},
+	"Pr01": {
+      "Front": {
+        "Name": "Great Wall",
+        "Sun": 2,
+        "Type": "Reaction",
+        "Category": "Defensive",
+        "Keywords": [
+          "Attack"
+        ],
+        "Requires": [
+          "Ancient Longaxe"
+        ],
+        "Target": "1 in R2",
+        "Roll": {
+          "ATT": [
+            "STR"
+          ],
+          "Modifiers": [
+            {
+              "Dice": 1,
+              "Triggers": [
+                "Athletics"
+              ]
+            },
+            {
+              "Dice": 1,
+              "Triggers": [
+                "Resilience",
+				"Warfare"
+              ]
+            }
+          ],
+          "Successes": {
+            "2": "Prevent ({Successes}+2) {damage}."
+          }
+        }
+      },
+      "Back": {
+        "Sun": 5,
+        "Moon": 2,
+        "Text": [
+          "Gain 4{armor}. Your MOB is reduced by 6"
+        ],
+        "Note": "You may choose not to refresh this card at the start of your Activation"
+      }
+    },
+	"Pr02": {
+      "Front": {
+        "Name": "Rend",
+        "Sun": 1,
+        "Type": "Action",
+        "Category": "Offensive",
+        "Keywords": [
+          "Attack",
+		  "Melee"
+        ],
+        "Requires": [
+          "Rusty Blade"
+        ],
+        "Target": "1 in R1",
+        "Roll": {
+          "ATT": [
+            "STR",
+			"AGI"
+          ],
+          "Modifiers": [
+            {
+              "Dice": 1,
+              "Triggers": [
+                "Poison"
+              ]
+            }
+          ],
+          "Successes": {
+            "2": "Deal ({successes}+2) [Poison] {damage}."
+          }
+        }
+      },
+      "Back": {
+		"Note": "Anytime: Pay 1 {fate} to refresh this card."
       }
 	}
   }
