@@ -12579,10 +12579,10 @@
         "Sun": 3,
         "Type": "Reaction",
         "Category": "Defensive",
+        "Condition": "Against Attack",
         "Requires": [
           "Brill Shield"
         ],
-        "Condition": "Against Attack",
         "Target": "Self",
         "Roll": {
           "ATT": [
@@ -12764,10 +12764,10 @@
         "Sun": 2,
         "Type": "Reaction",
         "Category": "Defensive",
-        "Requires": [
+        "Condition": "Against Attack",
+		"Requires": [
           "Tower Shield"
         ],
-        "Condition": "Against Attack",
         "Target": "Self",
         "Roll": {
           "ATT": [
@@ -12789,7 +12789,7 @@
             }
           ],
           "Successes": {
-            "2": "Prevent ({Successes}+2) {damage}."
+            "2": "Prevent ({successes}+2) {damage}."
           }
         }
       },
