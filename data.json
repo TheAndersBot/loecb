@@ -915,7 +915,9 @@
     {
       "Name": "Fighter",
       "Keywords": [
-        "Intimidation"
+        "Intimidation",
+		"Warfare",
+        "Close Combat"
       ],
       "AdvancementTrees": [
         "Warfare",
@@ -1139,7 +1141,9 @@
     {
       "Name": "Moonshield Paladin",
       "Keywords": [
-        "Leadership"
+        "Leadership",
+		"Battle Magic",
+        "Warfare"
       ],
       "AdvancementTrees": [
         "Battle Magic",
